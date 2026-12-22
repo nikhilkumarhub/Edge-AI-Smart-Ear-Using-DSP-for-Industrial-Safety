@@ -59,7 +59,7 @@ The project presentation and poster report:
 | Flash usage | 45.7 KB |
 | Physical motor test | 1 minute, 155 MFCC frames |
 
-The presentation shows separated GOOD/BROKEN feature clusters and a mixed recording in which the predicted class changes near the transition from normal to faulty audio. These are project-reported results; measurement conditions and the exact model export should be included before treating them as independently reproducible benchmarks.
+The team-provided Edge Impulse screenshots show visibly separated GOOD/BROKEN feature clusters, cepstral-coefficient (MFCC) features, and a mixed recording whose prediction changes from GOOD to BROKEN around the transition. The displayed timeline gives GOOD = 1.00 through timestamp 2,000, then BROKEN = 0.98 at 2,500 and BROKEN = 1.00 from 3,000 onward. These are qualitative project results; see [visual result interpretation](docs/validation.md#visual-result-interpretation).
 
 ## Repository layout
 
