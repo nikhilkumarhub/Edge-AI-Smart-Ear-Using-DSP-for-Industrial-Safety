@@ -1,0 +1,32 @@
+# Arduino / PlatformIO build output
+build/
+.pio/
+.vscode/
+*.elf
+*.bin
+*.map
+*.hex
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local secrets and credentials
+.env
+.env.*
+secrets.h
+credentials.h
+
+# Large local datasets and generated logs
+*.wav
+*.csv
+*.log
+!dataset/manifest.csv
+
+# Python cache (for future analysis scripts)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
