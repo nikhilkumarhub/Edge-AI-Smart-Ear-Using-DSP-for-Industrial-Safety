@@ -44,6 +44,10 @@ Tie the L/R channel-select pin to the level required by the selected I²S channe
 - DSP concepts: filtering, FFT and MFCC feature extraction
 - C/C++ for ESP32 firmware
 
+## Results and validation
+
+Detailed observations from the supplied Edge Impulse MFCC, training-set explorer and mixed-audio prediction screenshots are recorded in [docs/validation.md](docs/validation.md).
+
 ## Reported project results
 
 The project presentation and poster report:
