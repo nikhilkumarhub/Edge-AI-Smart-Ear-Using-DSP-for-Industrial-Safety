@@ -53,3 +53,15 @@ The following observations are based on the Edge Impulse screenshots supplied by
 4. **MFCC classification scatter:** The displayed MFCC projection shows GOOD and BROKEN samples occupying different regions, with a small number of green classified points visible among the two groups. Those points should be checked against the confusion matrix and raw prediction logs before describing them as errors or correct classifications.
 
 These screenshots support the qualitative claim that the selected MFCC representation separates the two recorded motor conditions and that the model responds to a GOOD-to-BROKEN transition. A rigorous performance claim still requires a held-out test set, confusion matrix, class-wise precision/recall, false-positive rate and tests across separate recording sessions.
+
+
+## Results shown in the Edge Impulse screenshots
+
+The project screenshots supplied on 22 December 2026 show these observations:
+
+1. **MFCC / cepstral coefficients:** an MFCC heatmap across approximately one second, with 13 displayed coefficient rows. The processed-feature preview begins with values `1.5089, -1.2494, -0.5316, -0.8835, -0.9940, 0.2002, 0.2926, ...`.
+2. **Training-set data explorer:** GOOD and BROKEN samples form visibly separated clusters in the displayed two-dimensional projection. This supports separability in the shown training feature space; it does not by itself prove held-out test accuracy.
+3. **Mixed-audio prediction timeline:** timestamps 0, 500, 1000, 1500 and 2000 show GOOD=1.00 and BROKEN=0.00. At timestamp 2500, BROKEN=0.98 and GOOD=0.02. From timestamp 3000 through 5000, BROKEN=1.00 and GOOD=0.00. This is consistent with the displayed transition from normal to faulty audio.
+4. **MFCC feature plot:** the displayed GOOD and BROKEN samples occupy different regions, while a small number of separately marked classified points appear around the plot. Their meaning should be checked against the raw prediction output before labelling them false positives or false negatives.
+
+These are visual observations transcribed from the supplied screenshots, not a fresh model evaluation. The screenshot image files themselves are not stored in this repository yet.
